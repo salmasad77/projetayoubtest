@@ -1,0 +1,432 @@
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  background-color: #ece7dd;
+}
+
+/* SAALMAAAAAAAAAAAA  NAVBAR + HERO SECTION */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ece7dd;
+}
+
+.navbar-logo {
+  width: 120px;
+  height: 120px;
+}
+
+.navbar-links ul {
+  list-style: none;
+}
+
+.navbar-links ul li {
+  display: flex;
+  gap: 60px;
+}
+
+.navbar-links ul li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 17px;
+ 
+}
+
+.navbar-links ul li a:hover {
+  color: #720505;
+}
+
+.navbar-icons i {
+  font-size: 20px;
+  margin-left: 10px;
+}
+
+.hero-section {
+  position: relative;
+}
+
+.hero-image {
+  width: 100%;
+  height: 500px;
+}
+
+.hero-text {
+  position: absolute;
+  top: 100px;
+  right: 50px;
+  color: white;
+  text-align: right;
+}
+
+.hero-text h1 {
+  font-size: 50px;
+  color: #fff;
+  text-shadow: 0 0 5px #720505, 0 0 10px #720505, 0 0 20px #ede5e9,
+    0 0 40px #720505, 0 0 80px #000000;
+}
+
+.hero-text i {
+  font-size: 30px;
+  margin: 5px 0 15px 0;
+  color: #000000;
+}
+
+.hero-btn {
+  padding: 10px 20px;
+  border: none;
+  background-color: #720505;
+  color: white;
+  font-size: 20px;
+  border-radius: 50px;
+  width: 200px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.hero-btn:hover {
+  background-color: #520303;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* FATIMEZAHRAAAAAAAAA ABOUT SECTION */
+.about-section {
+  background-color: #710909;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 0;
+}
+
+.about-container {
+  width: 80%;
+  display: flex;
+  justify-content: space-between; 
+}
+
+.about-title {
+  width: 30%;
+}
+
+.about-title h1 {
+  font-size: 55px;
+  color: #ece6dd;
+  text-shadow: 10px 5px 5px #360202;
+  margin: 0;
+}
+
+.about-content {
+  width: 65%;
+  color: #ece6dd;
+  text-align: justify;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.about-btn {
+  margin-top: 10px;
+}
+
+.about-btn a {
+  display: inline-block;
+  background-color: #ece6dd;
+  color: #720505;
+  padding: 12px 40px;
+  text-decoration: none;
+  letter-spacing: 1.5px;
+  border-radius: 25px;
+  transition: all 0.3s;
+}
+
+.about-btn a:hover {
+  background-color: #fff;
+  color: #360202;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* AYOUUUUUUUUUUUB .skillsection */
+
+.skillsection {
+  padding: 50px 20px;
+  text-align: center;
+  padding: 0px;
+  margin: 0px;
+
+  margin: 50px 200px 50px 200px;
+}
+
+section h1 {
+  display: flex;
+  justify-content: center;
+  color: rgb(0, 0, 0);
+  font-size: 55px;
+  padding-bottom: 20px;
+  text-shadow: 10px 5px 5px #360202;
+}
+.skillsection p {
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+  padding-bottom: 50px;
+}
+.skills {
+  display: flex;
+  justify-content: space-around;
+}
+.skills h2 {
+  margin-bottom: 0px;
+  color: rgb(0, 0, 0);
+}
+.focus {
+  align-items: center;
+}
+.skills span {
+  color: rgb(0, 0, 0);
+}
+.list ul li {
+  display: flex;
+
+  list-style: none;
+  align-items: center;
+  margin-bottom: 30px;
+  font-size: larger;
+  color: rgb(0, 0, 0);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  height: 40px;
+}
+label {
+  border: 200px;
+  width: 100px;
+  height: 30px;
+  background-color: #720505;
+  color: aliceblue;
+  border-radius: 15px 0px 0px 15px;
+  align-content: center;
+}
+
+progress {
+  border-radius: 1px solid #ccc;
+  border: none;
+  width: 300px;
+  height: 30px;
+}
+progress::-webkit-progress-bar {
+  border-radius: 0px 15px 15px 0px;
+  background-color: #ffffff;
+}
+
+progress::-webkit-progress-value {
+  border-radius: 0px 15px 15px 0px;
+  background: linear-gradient(90deg, #720505, #330101);
+}
+
+.bar {
+  border-radius: 100px;
+}
+
+progress::-webkit-progress-value {
+  background: linear-gradient(90deg, #720505, #d4b89c);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ACHRAAAAAAF PORTFOLIO */
+.portfolio-title {
+  padding-left: 30px;
+  text-shadow: 10px 5px 5px #360202;
+  font-size: 55px;
+  color: #ece6dd;
+  font-family: "Times New Roman", Times, serif;
+}
+
+/* === Structure générale === */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+  align-items: center;
+  padding: 50px 100px;
+}
+
+/* === Cartes === */
+article {
+  width: 300px;
+  height: 250px;
+  text-align: center;
+  justify-content: center;
+  box-shadow: 0 0 7px #360202;
+
+  transition: 0.5s;
+}
+
+article:hover {
+  transform: scale(1.1) translateY(50px);
+}
+
+/* === Textes === */
+.card-text {
+  padding-top: 60px;
+  justify-content: center;
+  font-size: 120%;
+  color: rgb(54, 2, 2);
+}
+
+.card-subtext {
+  color: rgb(0, 0, 0);
+  font-size: 120%;
+}
+
+/* === Ligne décorative === */
+.card-line {
+  background-color: rgb(49, 2, 2);
+  width: 100px;
+  height: 2px;
+  border: none;
+}
+
+/* === Couleurs spécifiques aux cartes === */
+.card-web-design {
+  background-color: #fff8d6;
+}
+.card-mobile-design {
+  background-color: #ece6dd;
+}
+.card-logo-design {
+  background-color: #fff8d6;
+}
+.card-web-app {
+  background-color: #ece6dd;
+}
+.card-mobile-app {
+  background-color: #fff8d6;
+}
+.card-pwa {
+  background-color: #ece6dd;
+}
+
+.griid {
+  background-color: #710909;
+  padding: 10px 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* YASSINE FOOTER */
+
+footer{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     border-width: thick;  
+       
+}
+
+    
+
+.hkk button{
+   
+ 
+    color: white;
+     border: 2px solid rgb(255, 255, 255);
+     padding: 12px 25px;
+    font-family: 'Times New Roman', Times, serif;
+     
+    
+    border-radius: 20px;
+  
+  background-color: #520303;
+    }
+    
+
+    
+ .b   
+
+    
+.bottom button{
+   
+   top: 100px;
+}
+.yassine{
+    display: flex;
+ 
+}
+i{
+    height: 18px;
+}
+h4{
+    margin-top: 0px;
+}
+.f5{
+    display:flex ;
+    
+}
+
+.siko{
+    padding-left:10px ;
+    
+}
+
+.siko h1 {
+   text-shadow: 10px 5px 5px #360202;
+}
